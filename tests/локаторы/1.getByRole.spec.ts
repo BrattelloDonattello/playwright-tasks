@@ -89,7 +89,7 @@ test.describe('Поиск вкладок и уведомлений по роля
   // 5. Найди содержимое вкладки по роли tabpanel и проверь его видимость
   test('Переключение между вкладками', async ({ page }) => {
     const settingsTab = page.locator('[data-todo="settingsTab"]'); // TODO(student): замените на корректный локатор
-      await expect(settingsTab).toHaveAttribute('aria-selected', 'false');
+    await expect(settingsTab).toHaveAttribute('aria-selected', 'false');
     await settingsTab.click();
     await expect(settingsTab).toHaveAttribute('aria-selected', 'true');
     const settingsPanel = page.locator('[data-todo="settingsPanel"]'); // TODO(student): замените на корректный локатор
@@ -102,7 +102,7 @@ test.describe('Поиск вкладок и уведомлений по роля
   // 3. Проверь что оно видимо и имеет класс alert-success
   test('Проверить уведомления на странице', async ({ page }) => {
     const successAlert = page.locator('[data-todo="successAlert"]'); // TODO(student): замените на корректный локатор
-      await expect(successAlert).toBeVisible();
+    await expect(successAlert).toBeVisible();
     await expect(successAlert).toHaveClass(/alert-success/);
   });
 });
